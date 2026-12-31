@@ -2,7 +2,7 @@
 
 Suíte de testes automatizados para a aplicação **Hub de Leitura**, cobrindo fluxos de **UI** (cadastro, login, catálogo, contato) e **API** (CRUD de usuários).
 
-> **Nota:** Este repositório contém apenas os testes. A API ([hub-de-leitura-api](https://github.com/jasonsilvaa/hub-de-leitura-api)) deve estar em execução em `http://localhost:3000` antes de rodar os testes localmente. No Jenkins, a API é clonada e iniciada automaticamente pelo pipeline.
+> **Nota:** Este repositório contém apenas os testes. A API ([hub-de-leitura-api](https://github.com/jasonsilvadev-ctrl/hub-de-leitura-api)) deve estar em execução em `http://localhost:3000` antes de rodar os testes localmente. No Jenkins, a API é clonada e iniciada automaticamente pelo pipeline.
 
 ## Funcionalidades testadas
 
@@ -27,14 +27,14 @@ Suíte de testes automatizados para a aplicação **Hub de Leitura**, cobrindo f
 
 - [Node.js](https://nodejs.org/) (v18 ou superior recomendado)
 - [npm](https://www.npmjs.com/)
-- API **Hub de Leitura** rodando em `http://localhost:3000` ([hub-de-leitura-api](https://github.com/jasonsilvaa/hub-de-leitura-api))
+- API **Hub de Leitura** rodando em `http://localhost:3000` ([hub-de-leitura-api](https://github.com/jasonsilvadev-ctrl/hub-de-leitura-api))
 
 ## Instalação
 
 ### 1. Subir a API (em outro terminal)
 
 ```bash
-git clone https://github.com/jasonsilvaa/hub-de-leitura-api.git
+git clone https://github.com/jasonsilvadev-ctrl/hub-de-leitura-api.git
 cd hub-de-leitura-api
 npm install
 npm run db
@@ -44,7 +44,7 @@ npm start
 ### 2. Instalar os testes
 
 ```bash
-git clone https://github.com/jasonsilvaa/HUB-DE-LEITURA.git
+git clone https://github.com/jasonsilvadev-ctrl/HUB-DE-LEITURA.git
 cd HUB-DE-LEITURA
 npm install
 ```
@@ -258,7 +258,7 @@ O projeto inclui um `Jenkinsfile` com pipeline declarativo para execução autom
 - **Node.js** (v18+) e **npm** disponíveis no agente (PATH)
 - **Git** disponível no agente (para clonar a aplicação)
 
-A API é obtida automaticamente do repositório [hub-de-leitura-api](https://github.com/jasonsilvaa/hub-de-leitura-api) — não é necessário subir o servidor manualmente antes do build.
+A API é obtida automaticamente do repositório [hub-de-leitura-api](https://github.com/jasonsilvadev-ctrl/hub-de-leitura-api) — não é necessário subir o servidor manualmente antes do build.
 
 ### Estágios do pipeline
 
@@ -275,7 +275,7 @@ A API é obtida automaticamente do repositório [hub-de-leitura-api](https://git
 1. Acesse Jenkins → **New Item** → **Pipeline**
 2. Em **Pipeline** → **Definition**: *Pipeline script from SCM*
 3. **SCM**: Git
-4. **Repository URL**: `https://github.com/jasonsilvaa/HUB-DE-LEITURA.git`
+4. **Repository URL**: `https://github.com/jasonsilvadev-ctrl/HUB-DE-LEITURA.git`
 5. **Branches to build** → **Branch Specifier**: `*/main` (não use `master`)
 6. **Script Path**: `Jenkinsfile`
 7. Salve e clique em **Build Now**
@@ -310,7 +310,7 @@ Se o erro persistir:
 
 ```bash
 # Terminal 1 — API
-git clone https://github.com/jasonsilvaa/hub-de-leitura-api.git
+git clone https://github.com/jasonsilvadev-ctrl/hub-de-leitura-api.git
 cd hub-de-leitura-api && npm install && npm run db && npm start
 
 # Terminal 2 — testes
